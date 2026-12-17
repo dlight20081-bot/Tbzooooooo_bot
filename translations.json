@@ -1,0 +1,42 @@
+{
+  "welcome": {
+    "en": "Welcome to Football Info Bot. Choose an option below:",
+    "es": "Bienvenido al Bot de Fútbol. Elige una opción:"
+  },
+  "menu_matches": {
+    "en": "Today's Matches",
+    "es": "Partidos de hoy"
+  },
+  "menu_news": {
+    "en": "Latest News",
+    "es": "Últimas noticias"
+  },
+  "menu_lang": {
+    "en": "Change Language",
+    "es": "Cambiar idioma"
+  },
+  "back": {
+    "en": "Back to Menu",
+    "es": "Volver al menú"
+  },
+  "no_data": {
+    "en": "No data available right now. Please check back later.",
+    "es": "No hay datos disponibles ahora. Vuelve más tarde."
+  },
+  "lang_set": {
+    "en": "Language set to English.",
+    "es": "Idioma cambiado a Español."
+  },
+  "news_header": {
+    "en": "Latest Football News:",
+    "es": "Últimas noticias de fútbol:"
+  },
+  "matches_header": {
+    "en": "Today's Football Matches:",
+    "es": "Partidos de fútbol de hoy:"
+  },
+  "source_note": {
+    "en": "Source: BBC Sport",
+    "es": "Fuente: BBC Sport"
+  }
+}
